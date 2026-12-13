@@ -383,3 +383,34 @@
 .tvm-episode-row.is-updating .tvm-ep-row-progress {
     width: 100%;
 }
+
+/* --- SEARCH RESULTS --- */
+.tvm-search-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tvm-search-row:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.tvm-search-poster {
+    width: 60px;
+    flex-shrink: 0;
+}
+
+.tvm-search-meta {
+    flex: 1;
+    min-width: 0;
+}
+
+.tvm-search-action {
+    flex-shrink: 0;
+}
